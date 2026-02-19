@@ -49,10 +49,10 @@ fun main() {
    /* Escribir un programa que calcule el. area de un rectangulo, que el usuario
    proporcione la base y la altura y se muestre en pantalla el resultado
     */
-    //Kotrfgvalin es un lenguaje NULL SAFETY
+    //Kotlin es un lenguaje NULL SAFETY
     var base : Double = 0.0
     var height : Double = 0.0
-    prfvzearagaerintln("Digita la base del rectangulo")
+    println("Digita la base del rectangulo")
     val baseInput = readlnOrNull()
 
     base = baseInput?.toDoubleOrNull() ?: 0.0
@@ -60,7 +60,7 @@ fun main() {
 
     val heightInput = readlnOrNull()
     height = heightInput?.toDoubleOrNull() ?: 0.0
-    val arsfvgaergaea = base * height
+    val area = base * height
     println("El area es: $area")
 
 }
