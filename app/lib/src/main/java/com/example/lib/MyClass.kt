@@ -1,6 +1,7 @@
 package com.example.lib
 
 fun main() {
+    //cositas que se revierten
 //pa comentar ctrl + k + c
 //pa descomentar ctrl + k + u
 //    //Variables INMUTABLES
